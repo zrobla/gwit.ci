@@ -1,6 +1,6 @@
 # GWIT – Global Wireless Integrated Technologies
 
-> GWIT est une entreprise d'ingénierie télécom basée à Abidjan (Côte d'Ivoire). Cœur de métier : benchmarking QoS, ingénierie 2G-5G, déploiement et installations télécom, conseil et formation pour opérateurs, régulateurs et entreprises en Afrique de l'Ouest. Son pôle Informatique couvre les infrastructures et réseaux, la cybersécurité, les logiciels et applications, la fourniture de matériel et le support.
+> GWIT est une entreprise d'ingénierie télécom basée à Abidjan (Côte d'Ivoire). Cœur de métier : benchmarking QoS, ingénierie 2G-5G, déploiement et installations télécom, conseil et formation pour opérateurs, régulateurs et entreprises en Afrique de l'Ouest. Son pôle Informatique couvre les infrastructures et réseaux, la cybersécurité, les logiciels et applications, la fourniture de matériel, le support et la formation.
 
 ## Télécoms (cœur de métier)
 
@@ -18,6 +18,7 @@
 - [Logiciels & applications](https://gwit.ci/informatique/logiciels-applications.html): logiciels de gestion, portails web, applications mobiles, intégrations
 - [Matériel & licences](https://gwit.ci/informatique/materiel-licences.html): fourniture, configuration et installation de matériel informatique et de licences
 - [Maintenance & support](https://gwit.ci/informatique/maintenance-support.html): assistance utilisateurs, contrats de maintenance, infogérance
+- [Formations IT](https://gwit.ci/informatique/formations.html): formations et prise en main des logiciels, bureautique, cybersécurité pour les utilisateurs, administration des systèmes
 - [Références](https://gwit.ci/informatique/references.html): cas client, situations types et analyses informatiques
 - [IT hub (English)](https://gwit.ci/en/it/): version anglaise du pôle Informatique
 

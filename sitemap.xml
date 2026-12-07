@@ -315,6 +315,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/maintenance-support.html"/>
   </url>
   <url>
+    <loc>https://www.gwit.ci/informatique/formations.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/formations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/formations.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/training.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/formations.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/training.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/formations.html"/>
+  </url>
+  <url>
     <loc>https://www.gwit.ci/informatique/references.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/references.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/references.html"/>

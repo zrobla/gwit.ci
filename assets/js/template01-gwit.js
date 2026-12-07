@@ -205,6 +205,28 @@
     window.addEventListener('load',revealSubnav);
   }
 
+  // Cartes de services : titres et intros alignés ligne par ligne
+  var equalCards=document.querySelectorAll('.it-universe .tm-services-grid .service-card');
+  if(equalCards.length){
+    var equalizeCards=function(){
+      ['.service-title','.service-intro'].forEach(function(sel){
+        var items=[];
+        equalCards.forEach(function(card){var el=card.querySelector(sel);if(el){el.style.minHeight='';items.push(el);}});
+        var rows={};
+        items.forEach(function(el){var top=el.closest('.service-card').parentNode.offsetTop;(rows[top]=rows[top]||[]).push(el);});
+        Object.keys(rows).forEach(function(k){
+          var row=rows[k];if(row.length<2)return;
+          var max=0;row.forEach(function(el){max=Math.max(max,el.offsetHeight);});
+          row.forEach(function(el){el.style.minHeight=max+'px';});
+        });
+      });
+    };
+    var equalTimer=null;
+    equalizeCards();
+    window.addEventListener('load',equalizeCards);
+    window.addEventListener('resize',function(){clearTimeout(equalTimer);equalTimer=setTimeout(equalizeCards,150);});
+    if(document.fonts&&document.fonts.ready){document.fonts.ready.then(equalizeCards);}
+  }
   var scrollTopButton=document.querySelector('.scroll-top');
   if(scrollTopButton){
     var toggleScrollTop=function(){
