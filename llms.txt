@@ -1,0 +1,28 @@
+# GWIT – Global Wireless Integrated Technologies
+
+> GWIT est une entreprise d'ingénierie télécom basée à Abidjan (Côte d'Ivoire). Cœur de métier : benchmarking QoS, ingénierie 2G-5G, déploiement et installations télécom, conseil et formation pour opérateurs, régulateurs et entreprises en Afrique de l'Ouest. Son pôle Informatique couvre les infrastructures et réseaux, la cybersécurité, les logiciels et applications, la fourniture de matériel et le support.
+
+## Télécoms (cœur de métier)
+
+- [Nos services](https://gwit.ci/nos-services.html): vue d'ensemble des expertises GWIT
+- [Benchmarking QoS](https://gwit.ci/services/benchmarking.html): campagnes de mesure de la qualité réseau et restitution exécutive
+- [Ingénierie télécom 2G-5G](https://gwit.ci/services/ingenierie-telecom.html): plans directeurs radio et transmission, optimisation, pilotage CAPEX/OPEX
+- [Déploiement & installations](https://gwit.ci/services/installations-telecom.html): déploiement de sites, recette et dossiers as-built
+- [Support & formation](https://gwit.ci/services/conseil-formation.html): montée en compétences des équipes techniques
+
+## Informatique
+
+- [Pôle Informatique](https://gwit.ci/informatique/): intégration de solutions informatiques, du conseil à l'exploitation
+- [Infrastructures & réseaux](https://gwit.ci/informatique/infrastructure-reseaux.html): câblage, LAN/Wi-Fi, interconnexion de sites, salles serveurs, virtualisation, supervision
+- [Cybersécurité & continuité](https://gwit.ci/informatique/cybersecurite.html): audit, protection, SOC 24/7, plans de reprise d'activité
+- [Logiciels & applications](https://gwit.ci/informatique/logiciels-applications.html): logiciels de gestion, portails web, applications mobiles, intégrations
+
+## Ressources
+
+- [Blog & analyses](https://gwit.ci/gwit-blog-telecom-it-analyses.html): analyses télécom et IT
+- [À propos](https://gwit.ci/a-propos.html): histoire, équipe et méthode GWIT
+- [English version](https://gwit.ci/en/): site en anglais
+
+## Contact
+
+- [Contact](https://gwit.ci/contact.html): demande de briefing ou de devis, contact@gwit.ci, +225 07 00 07 73 73

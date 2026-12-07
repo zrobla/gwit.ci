@@ -186,6 +186,25 @@
     }
   }
 
+  // Pré-sélection du besoin depuis les CTA (contact.html?besoin=it-infra)
+  var needSelect=document.getElementById('serviceNeed');
+  if(needSelect&&window.URLSearchParams){
+    var needKey=(new URLSearchParams(window.location.search).get('besoin')||'').replace(/[^a-z0-9-]/gi,'');
+    var needOption=needKey?needSelect.querySelector('option[data-key="'+needKey+'"]'):null;
+    if(needOption){needOption.selected=true;}
+  }
+
+  // Sous-navigation du pôle : rendre l'onglet actif visible sur mobile
+  var activeSubnav=document.querySelector('.it-subnav a[aria-current="page"]');
+  if(activeSubnav&&activeSubnav.parentNode&&activeSubnav.parentNode.parentNode){
+    var subnavList=activeSubnav.parentNode.parentNode;
+    var revealSubnav=function(){
+      subnavList.scrollLeft+=activeSubnav.getBoundingClientRect().left-subnavList.getBoundingClientRect().left-16;
+    };
+    revealSubnav();
+    window.addEventListener('load',revealSubnav);
+  }
+
   var scrollTopButton=document.querySelector('.scroll-top');
   if(scrollTopButton){
     var toggleScrollTop=function(){

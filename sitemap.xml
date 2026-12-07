@@ -51,10 +51,19 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/services/installations-telecom.html"/>
   </url>
   <url>
-    <loc>https://www.gwit.ci/services/solutions-it.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/services/solutions-it.html"/>
+    <loc>https://www.gwit.ci/informatique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/services/it-solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/services/solutions-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/infrastructure-reseaux.html</loc>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/cybersecurite.html</loc>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/logiciels-applications.html</loc>
   </url>
   <url>
     <loc>https://www.gwit.ci/services/conseil-formation.html</loc>
@@ -172,9 +181,9 @@
   </url>
   <url>
     <loc>https://www.gwit.ci/en/services/it-solutions.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/services/solutions-it.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/services/it-solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/services/solutions-it.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/"/>
   </url>
   <url>
     <loc>https://www.gwit.ci/en/services/advisory-training.html</loc>

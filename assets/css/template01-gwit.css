@@ -1421,3 +1421,104 @@ body.service-page .case-study-actions{display:flex;justify-content:flex-start}
 /* --- Site credit (discreet) --- */
 .site-credit{color:rgba(3,20,55,.35);font-size:.58rem;letter-spacing:.01em;text-decoration:none;transition:color .3s ease}
 .site-credit:hover{color:rgba(228,236,255,.45)}
+
+/* --- Univers GWIT : Télécoms (cœur de métier) / Informatique --- */
+:root{--gwit-telecom-strong:#007a7a;--gwit-it-accent:#1a5fd0;--gwit-it-accent-dark:#134aa6;--gwit-it-soft:#eaf1fd}
+.universe-bar{background:var(--brand-primary);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+.universe-bar-inner{display:flex;align-items:center;justify-content:center;gap:12px;min-height:40px;padding-top:4px;padding-bottom:4px}
+.universe-bar-label{font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:rgba(228,236,255,.8)}
+.universe-switch{display:inline-flex;gap:2px;padding:3px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18)}
+.universe-link{display:inline-flex;align-items:center;gap:7px;padding:5px 15px;border-radius:999px;font-size:.86rem;font-weight:700;letter-spacing:.02em;line-height:1.3;color:rgba(255,255,255,.88);text-decoration:none;transition:background .2s ease,color .2s ease,box-shadow .2s ease}
+.universe-link:hover{color:#fff;background:rgba(255,255,255,.12)}
+.universe-link.is-active{color:#fff;background:var(--gwit-telecom-strong);box-shadow:0 4px 12px rgba(0,0,0,.22)}
+.universe-link.universe-link-it.is-active{background:var(--gwit-it-accent)}
+.universe-link:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media (max-width:575.98px){
+  .universe-bar-inner{justify-content:center;min-height:38px}
+  .universe-bar-label{display:none}
+  .universe-link{padding:5px 13px;font-size:.84rem}
+}
+
+/* Méga-menu Services : colonne Télécoms puis colonne Informatique */
+.navbar-premium .dropdown-mega{padding:.6rem}
+.navbar-premium .dropdown-mega .mega-col{list-style:none}
+.navbar-premium .dropdown-mega .mega-head{display:block;padding:.35rem 1rem .5rem;margin-bottom:.3rem;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;font-weight:800;color:var(--gwit-telecom-strong);border-bottom:2px solid rgba(0,152,152,.22)}
+.navbar-premium .dropdown-mega .mega-head small{display:block;margin-top:2px;font-size:.72rem;letter-spacing:.02em;text-transform:none;font-weight:600;color:#5b6b8a}
+.navbar-premium .dropdown-mega .mega-col-it .mega-head{color:var(--gwit-it-accent);border-bottom-color:rgba(26,95,208,.25)}
+.navbar-premium .dropdown-mega .mega-list{list-style:none;padding:0;margin:0}
+.navbar-premium .dropdown-mega .dropdown-item{border-radius:8px}
+.navbar-premium .dropdown-mega .mega-col-it .dropdown-item:hover,
+.navbar-premium .dropdown-mega .mega-col-it .dropdown-item:focus{color:var(--gwit-it-accent-dark);background:var(--gwit-it-soft)}
+.navbar-premium .dropdown-mega .dropdown-item[aria-current="page"]{color:var(--gwit-telecom-strong);background:rgba(0,152,152,.08)}
+.navbar-premium .dropdown-mega .mega-col-it .dropdown-item[aria-current="page"]{color:var(--gwit-it-accent-dark);background:var(--gwit-it-soft)}
+@media (min-width:992px){
+  .navbar-premium .dropdown-mega.show{display:grid;grid-template-columns:repeat(2,minmax(240px,1fr));gap:4px 12px;min-width:540px}
+}
+@media (max-width:991.98px){
+  .navbar-premium .dropdown-mega .mega-col + .mega-col{margin-top:.5rem}
+}
+
+/* Sous-navigation du pôle Informatique */
+.it-subnav{background:#fff;border-bottom:1px solid rgba(6,25,72,.1)}
+.it-subnav ul{position:relative;display:flex;gap:6px;list-style:none;margin:0;padding:10px 0;overflow-x:auto;scrollbar-width:thin}
+.it-subnav li{flex:0 0 auto}
+.it-subnav a{display:inline-flex;align-items:center;gap:7px;padding:7px 14px;border-radius:999px;font-size:.92rem;font-weight:700;color:#1f2f5a;text-decoration:none;border:1px solid transparent;white-space:nowrap}
+.it-subnav a:hover{color:var(--gwit-it-accent-dark);background:var(--gwit-it-soft)}
+.it-subnav a[aria-current="page"]{color:#fff;background:var(--gwit-it-accent)}
+.it-subnav a:focus-visible{outline:2px solid var(--gwit-it-accent);outline-offset:2px}
+
+/* Accent bleu de l'univers Informatique (même marque, repère visuel distinct) */
+body.it-universe .service-hero-container:before{background:rgba(26,95,208,.6)}
+body.it-universe .service-pill{background:var(--gwit-it-soft);border-color:rgba(26,95,208,.25);color:var(--gwit-it-accent-dark)}
+body.it-universe .service-aside-card{background:var(--gwit-it-accent);box-shadow:0 10px 22px rgba(19,74,166,.25)}
+body.it-universe .service-section-title:after{background:var(--gwit-it-accent)}
+body.it-universe .service-detail-list li:before{color:var(--gwit-it-accent)}
+body.it-universe .service-process-step span{background:rgba(26,95,208,.12);color:var(--gwit-it-accent)}
+body.it-universe .service-primary-cta{background:var(--gwit-it-accent);box-shadow:0 10px 20px rgba(26,95,208,.22)}
+body.it-universe .service-primary-cta:hover{background:var(--gwit-it-accent-dark)}
+body.it-universe .service-secondary-cta:hover{border-color:rgba(26,95,208,.45);color:var(--gwit-it-accent)!important}
+body.it-universe :is(.service-primary-cta,.service-secondary-cta):focus-visible{outline-color:rgba(26,95,208,.55)}
+/* Lecture confortable sur les pages du pôle */
+body.it-universe .service-lead{font-size:1.1rem;line-height:1.7}
+body.it-universe .service-section-text{font-size:1.06rem}
+body.it-universe .service-detail-card p{font-size:1rem;line-height:1.6}
+body.it-universe .service-detail-list li{font-size:1rem;line-height:1.55}
+body.it-universe .service-detail-card h3{font-size:1rem}
+body.it-universe .service-process-step p{font-size:1rem;line-height:1.55}
+body.it-universe .service-aside-list li{font-size:.98rem}
+body.it-universe .service-metric p{font-size:.96rem}
+
+/* Cartes de domaines du pôle */
+.it-domain-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.it-domain-card{display:flex;flex-direction:column;gap:10px;height:100%;padding:20px;border:1px solid rgba(6,25,72,.12);border-radius:16px;background:#fff;color:#1f2f5a;text-decoration:none;box-shadow:0 10px 24px rgba(6,25,72,.07);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+a.it-domain-card:hover{transform:translateY(-3px);border-color:rgba(26,95,208,.4);box-shadow:0 16px 30px rgba(19,74,166,.14);color:#1f2f5a}
+a.it-domain-card:focus-visible{outline:2px solid var(--gwit-it-accent);outline-offset:3px}
+.it-domain-icon{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:12px;background:var(--gwit-it-soft);color:var(--gwit-it-accent);font-size:1.35rem}
+.it-domain-card h3{margin:0;font-size:1.08rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:#1f2f5a}
+.it-domain-card p{margin:0;font-size:1rem;line-height:1.6;color:#3a4d69}
+.it-domain-more{margin-top:auto;font-size:.92rem;font-weight:800;letter-spacing:.03em;color:var(--gwit-it-accent)}
+
+/* Bandeau d'accueil « Deux expertises, un interlocuteur » */
+.universe-band{padding:56px 0;background:linear-gradient(115deg,#061948 0%,#0b2a6b 58%,#134aa6 100%);color:#fff}
+.universe-band-inner{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+.universe-band-kicker{margin:0 0 8px;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:#9cc0ff}
+.universe-band h2{margin:0 0 12px;color:#fff;font-size:clamp(1.4rem,1.1rem + 1vw,2rem);font-weight:800;line-height:1.2}
+.universe-band-text p{margin:0 0 18px;font-size:1.1rem;line-height:1.7;color:rgba(235,242,255,.92)}
+.universe-band-cta{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:999px;background:#fff;color:#0b2a6b;font-weight:800;font-size:.9rem;letter-spacing:.03em;text-transform:uppercase;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.universe-band-cta:hover{color:#0b2a6b;transform:translateY(-1px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.universe-band-cta:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.universe-band-links{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.universe-band-links a{display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;font-weight:700;font-size:1.02rem;text-decoration:none;transition:background .2s ease,transform .2s ease}
+.universe-band-links a:hover{background:rgba(255,255,255,.16);transform:translateX(3px);color:#fff}
+.universe-band-links a:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.universe-band-links i{font-size:1.25rem;color:#9cc0ff}
+@media (max-width:991.98px){
+  .universe-band{padding:42px 0}
+  .universe-band-inner{grid-template-columns:1fr;gap:20px}
+}
+/* Niveaux de titres corrects (h2/h3) avec le rendu des cartes existantes */
+body.service-page .service-aside-card .service-aside-title{margin:0 0 8px;font-size:.98rem;letter-spacing:.08em;text-transform:uppercase;font-weight:800;color:#fff}
+body.service-page .service-process-step .service-step-title{margin:0 0 6px;font-size:.96rem;text-transform:uppercase;letter-spacing:.06em;color:#1f2f5a;font-weight:800}
+/* Le bandeau Pôle Informatique garde son fond sur l'accueil (fond blanc forcé sur les sections) */
+.home-page #main > section.universe-band,.home-page #main > .section-spacing > section.universe-band{background:linear-gradient(115deg,#061948 0%,#0b2a6b 58%,#134aa6 100%)!important}
+.home-page .universe-band h2{color:#fff!important}
