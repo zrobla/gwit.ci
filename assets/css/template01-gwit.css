@@ -1466,6 +1466,13 @@ body.service-page .case-study-actions{display:flex;justify-content:flex-start}
 .it-subnav a:hover{color:var(--gwit-it-accent-dark);background:var(--gwit-it-soft)}
 .it-subnav a[aria-current="page"]{color:#fff;background:var(--gwit-it-accent)}
 .it-subnav a:focus-visible{outline:2px solid var(--gwit-it-accent);outline-offset:2px}
+@media (min-width:992px){
+  .it-subnav ul{flex-wrap:wrap;justify-content:center;overflow-x:visible;gap:2px}
+  .it-subnav a{padding:6px 10px;font-size:.9rem;gap:6px}
+}
+@media (min-width:992px) and (max-width:1199.98px){
+  .it-subnav a i{display:none}
+}
 
 /* Accent bleu de l'univers Informatique (même marque, repère visuel distinct) */
 body.it-universe .service-hero-container:before{background:rgba(26,95,208,.6)}

@@ -46,7 +46,7 @@
       <span class="universe-bar-label" aria-hidden="true">Our domains</span>
       <div class="universe-switch">
         <a class="universe-link is-active" aria-current="true" href="index.html"><i class="bi bi-broadcast-pin" aria-hidden="true"></i>Telecoms</a>
-        <a class="universe-link universe-link-it" href="services/it-solutions.html"><i class="bi bi-cpu" aria-hidden="true"></i>IT</a>
+        <a class="universe-link universe-link-it" href="it/index.html"><i class="bi bi-cpu" aria-hidden="true"></i>IT</a>
       </div>
     </div>
   </nav>
@@ -78,8 +78,12 @@
               <li class="mega-col mega-col-it">
                 <span class="mega-head">IT<small>Integration & cyber</small></span>
                 <ul class="mega-list">
-                  <li><a class="dropdown-item" href="services/it-solutions.html">IT & Cyber Solutions</a></li>
-                  <li><a class="dropdown-item" href="../informatique/index.html" hreflang="fr">IT hub (in French)</a></li>
+                  <li><a class="dropdown-item" href="it/index.html">IT hub overview</a></li>
+                  <li><a class="dropdown-item" href="it/infrastructure-networks.html">Infrastructure & networks</a></li>
+                  <li><a class="dropdown-item" href="it/cybersecurity.html">Cybersecurity</a></li>
+                  <li><a class="dropdown-item" href="it/software-applications.html">Software & applications</a></li>
+                  <li><a class="dropdown-item" href="it/hardware-licensing.html">Hardware & licensing</a></li>
+                  <li><a class="dropdown-item" href="it/maintenance-support.html">Maintenance & support</a></li>
                 </ul>
               </li>
             </ul>
@@ -251,12 +255,20 @@
                                     <label for="serviceNeed" class="form-label">Primary need</label>
                                     <select id="serviceNeed" name="serviceNeed" class="form-select" required>
                                         <option value="">Select</option>
-                                        <option>QoS &amp; QoE benchmarking</option>
-                                        <option>2G-5G engineering / master plan</option>
-                                        <option>Deployment &amp; installations</option>
-                                        <option>IT solutions / SOC / Cyber</option>
-                                        <option>Advisory &amp; training</option>
-                                        <option>Other</option>
+                                        <optgroup label="Telecoms">
+                                            <option data-key="benchmarking">QoS &amp; QoE benchmarking</option>
+                                            <option data-key="ingenierie">2G-5G engineering / master plan</option>
+                                            <option data-key="deploiement">Deployment &amp; installations</option>
+                                            <option data-key="formation">Advisory &amp; training</option>
+                                        </optgroup>
+                                        <optgroup label="IT">
+                                            <option data-key="it-infra">IT infrastructure &amp; networks</option>
+                                            <option data-key="it-cyber">IT cybersecurity &amp; continuity (SOC, DRP)</option>
+                                            <option data-key="it-logiciels">IT software &amp; applications</option>
+                                            <option data-key="it-materiel">IT hardware &amp; licensing</option>
+                                            <option data-key="it-support">IT maintenance &amp; support</option>
+                                        </optgroup>
+                                        <option data-key="autre">Other</option>
                                     </select>
                                 </div>
                                 <div class="col-md-6">
@@ -365,8 +377,12 @@
         <div class="col-6 col-lg-2 footer-col-it">
           <h6>IT</h6>
           <ul class="list-unstyled m-0">
-            <li><a class="small-link" href="services/it-solutions.html">IT & Cyber Solutions</a></li>
-            <li><a class="small-link" href="../informatique/index.html" hreflang="fr">IT hub (in French)</a></li>
+            <li><a class="small-link" href="it/index.html">IT hub overview</a></li>
+            <li><a class="small-link" href="it/infrastructure-networks.html">Infrastructure & networks</a></li>
+            <li><a class="small-link" href="it/cybersecurity.html">Cybersecurity</a></li>
+            <li><a class="small-link" href="it/software-applications.html">Software & applications</a></li>
+            <li><a class="small-link" href="it/hardware-licensing.html">Hardware & licensing</a></li>
+            <li><a class="small-link" href="it/maintenance-support.html">Maintenance & support</a></li>
           </ul>
         </div>
         <div class="col-6 col-lg-2">

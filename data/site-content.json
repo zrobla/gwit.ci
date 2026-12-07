@@ -15,6 +15,9 @@
     "informatique/infrastructure-reseaux.html",
     "informatique/cybersecurite.html",
     "informatique/logiciels-applications.html",
+    "informatique/materiel-licences.html",
+    "informatique/maintenance-support.html",
+    "informatique/references.html",
     "services/conseil-formation.html",
     "analyse-campagne-qos-5g.html",
     "analyse-data-storytelling-comites.html",
@@ -27,7 +30,14 @@
     "blog-programmes-alliances-gwit.html",
     "blog-qos-5g.html",
     "blog-soc-operateurs-africains.html",
-    "en/index.html"
+    "en/index.html",
+    "en/it/index.html",
+    "en/it/infrastructure-networks.html",
+    "en/it/cybersecurity.html",
+    "en/it/software-applications.html",
+    "en/it/hardware-licensing.html",
+    "en/it/maintenance-support.html",
+    "en/it/references.html"
   ],
   "images": [
     "assets/images/logos/gwit-1.jpeg",

@@ -51,21 +51,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/services/installations-telecom.html"/>
   </url>
   <url>
-    <loc>https://www.gwit.ci/informatique/</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/services/it-solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/"/>
-  </url>
-  <url>
-    <loc>https://www.gwit.ci/informatique/infrastructure-reseaux.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gwit.ci/informatique/cybersecurite.html</loc>
-  </url>
-  <url>
-    <loc>https://www.gwit.ci/informatique/logiciels-applications.html</loc>
-  </url>
-  <url>
     <loc>https://www.gwit.ci/services/conseil-formation.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/services/conseil-formation.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/services/advisory-training.html"/>
@@ -180,12 +165,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/services/installations-telecom.html"/>
   </url>
   <url>
-    <loc>https://www.gwit.ci/en/services/it-solutions.html</loc>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/services/it-solutions.html"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/"/>
-  </url>
-  <url>
     <loc>https://www.gwit.ci/en/services/advisory-training.html</loc>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/services/conseil-formation.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/services/advisory-training.html"/>
@@ -262,5 +241,89 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/blog-programmes-alliances-gwit.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/blog-programs-alliances.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/blog-programmes-alliances-gwit.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/infrastructure-reseaux.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/infrastructure-reseaux.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/infrastructure-networks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/infrastructure-reseaux.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/infrastructure-networks.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/infrastructure-reseaux.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/infrastructure-networks.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/infrastructure-reseaux.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/cybersecurite.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/cybersecurite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/cybersecurity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/cybersecurite.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/cybersecurity.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/cybersecurite.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/cybersecurity.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/cybersecurite.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/logiciels-applications.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/logiciels-applications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/software-applications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/logiciels-applications.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/software-applications.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/logiciels-applications.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/software-applications.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/logiciels-applications.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/materiel-licences.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/materiel-licences.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/hardware-licensing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/materiel-licences.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/hardware-licensing.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/materiel-licences.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/hardware-licensing.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/materiel-licences.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/maintenance-support.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/maintenance-support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/maintenance-support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/maintenance-support.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/maintenance-support.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/maintenance-support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/maintenance-support.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/maintenance-support.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/informatique/references.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/references.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/references.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/references.html"/>
+  </url>
+  <url>
+    <loc>https://www.gwit.ci/en/it/references.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.gwit.ci/informatique/references.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.gwit.ci/en/it/references.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.gwit.ci/informatique/references.html"/>
   </url>
 </urlset>

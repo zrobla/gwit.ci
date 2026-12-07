@@ -16,6 +16,10 @@
 - [Infrastructures & réseaux](https://gwit.ci/informatique/infrastructure-reseaux.html): câblage, LAN/Wi-Fi, interconnexion de sites, salles serveurs, virtualisation, supervision
 - [Cybersécurité & continuité](https://gwit.ci/informatique/cybersecurite.html): audit, protection, SOC 24/7, plans de reprise d'activité
 - [Logiciels & applications](https://gwit.ci/informatique/logiciels-applications.html): logiciels de gestion, portails web, applications mobiles, intégrations
+- [Matériel & licences](https://gwit.ci/informatique/materiel-licences.html): fourniture, configuration et installation de matériel informatique et de licences
+- [Maintenance & support](https://gwit.ci/informatique/maintenance-support.html): assistance utilisateurs, contrats de maintenance, infogérance
+- [Références](https://gwit.ci/informatique/references.html): cas client, situations types et analyses informatiques
+- [IT hub (English)](https://gwit.ci/en/it/): version anglaise du pôle Informatique
 
 ## Ressources
 
