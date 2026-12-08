@@ -1,10 +1,12 @@
-const CACHE_NAME = "gwit-site-v1";
+const CACHE_NAME = "gwit-site-v2";
 const SHELL = ["/", "/index.html"];
 
 self.addEventListener("install", function (event) {
   event.waitUntil(
     caches.open(CACHE_NAME).then(function (cache) {
       return cache.addAll(SHELL);
+    }).then(function () {
+      return self.skipWaiting();
     })
   );
 });
@@ -20,31 +22,61 @@ self.addEventListener("activate", function (event) {
           return Promise.resolve();
         })
       );
+    }).then(function () {
+      return self.clients.claim();
     })
   );
 });
 
+function storeInCache(request, response) {
+  if (!response || response.status !== 200 || response.type !== "basic") {
+    return;
+  }
+  var copy = response.clone();
+  caches.open(CACHE_NAME).then(function (cache) {
+    cache.put(request, copy);
+  });
+}
+
+function isPageRequest(request) {
+  var accept = request.headers.get("accept") || "";
+  return request.mode === "navigate" || accept.indexOf("text/html") !== -1;
+}
+
 self.addEventListener("fetch", function (event) {
-  if (event.request.method !== "GET") {
+  var request = event.request;
+
+  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) {
     return;
   }
 
-  event.respondWith(
-    caches.match(event.request).then(function (cachedResponse) {
-      return (
-        cachedResponse ||
-        fetch(event.request).then(function (networkResponse) {
-          if (!networkResponse || networkResponse.status !== 200 || networkResponse.type !== "basic") {
-            return networkResponse;
-          }
+  // Pages: network first so a new version is visible immediately; cache only as offline fallback.
+  if (isPageRequest(request)) {
+    event.respondWith(
+      fetch(request).then(function (networkResponse) {
+        storeInCache(request, networkResponse);
+        return networkResponse;
+      }).catch(function () {
+        return caches.match(request).then(function (cachedResponse) {
+          return cachedResponse || caches.match("/");
+        });
+      })
+    );
+    return;
+  }
 
-          var copy = networkResponse.clone();
-          caches.open(CACHE_NAME).then(function (cache) {
-            cache.put(event.request, copy);
-          });
-          return networkResponse;
-        })
-      );
+  // Assets: serve from cache when present, refresh it in the background.
+  event.respondWith(
+    caches.match(request).then(function (cachedResponse) {
+      var networkFetch = fetch(request).then(function (networkResponse) {
+        storeInCache(request, networkResponse);
+        return networkResponse;
+      });
+      if (cachedResponse) {
+        networkFetch.catch(function () {});
+        return cachedResponse;
+      }
+      return networkFetch;
     })
   );
 });
